@@ -1,7 +1,11 @@
 # Welcome to the MeetRoom wiki!
 
 ***
-#### Для запуска данного проекта необходимо в первую очередь загрузить его с помощью одной из следующих команд:
+1. [Локальный запуск](#local)
+2. [Развёртывание в производственной среде](#deploy)
+
+***
+#### <a name="local"></a> Для запуска данного проекта необходимо в первую очередь загрузить его с помощью одной из следующих команд:
 > 1. $ git clone https://github.com/dkrishen/MRA.Complete.git
 > 2. $ git clone git@github.com:dkrishen/MRA.Complete.git
 > 3. $ gh repo clone dkrishen/MRA.Complete
@@ -27,8 +31,7 @@
 После выполнения будут запущены все контейнеры, и попасть в приложение можно будет по адресу http://localhost:4200
 
 ***
-
-#### Для развертывания проекта в производственной среде необходимо выполнить следующие шаги:
+### <a name="deploy"></a> Для развертывания проекта в производственной среде необходимо выполнить следующие шаги:
 ##### 1. Изменить значение defaultConfiguration для build в файле angular.json на production;
 ##### 2. заменить в файле sso.config.prod.ts в проекте Angular.SPA в папке src/app значение issuer на ваш hostname;
 ##### 3. Заменить в файле enviroment.prod.ts в проекте Angular.SPA в папке src/enviroments значения authApi, backApi, tokenWhiteListedDomains на ваш hostname;

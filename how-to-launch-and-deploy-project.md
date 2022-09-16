@@ -32,14 +32,14 @@
 ##### <a name="docker"></a> Для второго способа открываем корень решения и заходим в каталог deploy, в котором открываем терминал. Запуск проекта выполняем с помощью команды:
 > $ docker-compose up -d
 
-После выполнения будут запущены все контейнеры, и попасть в приложение можно будет по адресу http://localhost:4200
+После выполнения будут запущены все контейнеры, и попасть в приложение можно будет по адресу http://host.docker.internal:4200
 
 ***
 ### <a name="deploy"></a> Для развертывания проекта в производственной среде необходимо выполнить следующие шаги:
 ##### 1. Изменить значение defaultConfiguration для build в файле angular.json на production;
 ##### 2. заменить в файле sso.config.prod.ts в проекте Angular.SPA в папке src/app значение issuer на ваш hostname;
 ##### 3. Заменить в файле enviroment.prod.ts в проекте Angular.SPA в папке src/enviroments значения authApi, backApi, tokenWhiteListedDomains на ваш hostname;
-##### 4. Заменить в файле Configuration.cs в проекте Identity.API значения RedirectUris, PostLogoutRedirectUris, AllowedCorsOrigins для клиента MRA.Angular на ваш hostname;
+##### 4. Заменить в файле appsetting.json в проекте Identity.API значение AngularUrl на ваш hostname;
 ##### 5. Открыть терминал в папке deploy и выполнить следующие шаги:
 ###### Сбилдить образы:
 > 1. $ docker-compose -f docker-compose.yml -f docker-compose.production.yml up -d

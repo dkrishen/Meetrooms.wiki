@@ -85,6 +85,6 @@
 > 3. $ sudo docker stop bookings
 
 Для запуска:
-> 1. $ sudo docler start identity
+> 1. $ sudo docker start identity
 > 2. $ sudo docker start rooms
 > 3. $ sudo docker start bookings
